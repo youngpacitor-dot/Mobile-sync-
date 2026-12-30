@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Sync",
+  "description": "Complete offline native Android Kotlin project (Android Studio ready) for automatic GSM cellular SMS synchronization between Phone A and Phone B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
